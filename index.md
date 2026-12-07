@@ -4,7 +4,7 @@ layout: default
 
 <img class="profile-picture" src="{{site.baseurl}}/{{site.profile-picture}}">
 
-I am a Senior Research Scientist at the [Seattle Research Lab (SRL)](https://research.nvidia.com/labs/srl/) at NVIDIA, working on robotics and AI. My research interests include generalist robot policies, evaluation and benchmarking. I received my Ph.D. in Robotics from Carnegie Mellon University, and my B.A.Sc. in Engineering Science from the University of Toronto, with a major in Aerospace.
+I am a Senior Research Scientist at the [Seattle Robotics Lab (SRL)](https://research.nvidia.com/labs/srl/) at NVIDIA, working on robotics and AI. My research interests include generalist robot policies, reasoning for robot foundation models, and evaluation and benchmarking. I am the creator of [RoboLab](https://github.com/NVlabs/RoboLab/) and I maintain the [RoboLab Leaderboard](https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html). I received my Ph.D. in Robotics from Carnegie Mellon University, and my B.A.Sc. in Engineering Science from the University of Toronto, with a major in Aerospace.
 
 You can contact me at xuningy at nvidia dot com.
 
